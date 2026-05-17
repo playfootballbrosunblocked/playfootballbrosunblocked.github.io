@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://playfootballbrosunblocked.github.io/sitemap.xml
